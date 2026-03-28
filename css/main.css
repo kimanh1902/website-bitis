@@ -1,0 +1,286 @@
+/* --- RESET CƠ BẢN --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: #ffffff;
+  color: #333;
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* CLASS QUAN TRỌNG: CONTAINER GIÚP CĂN GIỮA VÀ SỬA LỖI THỤT LỀ */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* --- TOP BAR (Thanh đen trên cùng) --- */
+.top-bar {
+  background-color: #000;
+  color: #fff;
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  padding: 8px 0;
+}
+
+.top-bar-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.top-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.flag-icon {
+  height: 16px;
+}
+
+/* --- MAIN HEADER --- */
+.main-header {
+  background-color: #fff;
+  border-bottom: 2px solid #e3352f; /* Đường kẻ đỏ đặc trưng Biti's */
+  padding: 15px 0;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img {
+  height: 50px;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-menu a {
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #000;
+  transition: color 0.3s;
+}
+
+.nav-menu a:hover {
+  color: #e3352f;
+}
+
+.header-icons {
+  display: flex;
+  gap: 15px;
+  font-size: 18px;
+}
+
+/* --- HERO BANNER --- */
+.hero-banner {
+  width: 100%;
+}
+
+.banner-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* --- PRODUCT SECTIONS --- */
+.product-section {
+  padding: 50px 0;
+}
+
+.section-title {
+  font-family: "Roboto", sans-serif;
+  font-size: 24px;
+  color: #a02338; /* Màu đỏ sậm */
+  text-align: center;
+  margin-bottom: 40px;
+  font-weight: 500;
+}
+
+/* SỬA LỖI KÍCH THƯỚC: CHIA LƯỚI 4 CỘT CHUẨN XÁC */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    4,
+    1fr
+  ); /* Ép hiển thị 4 sản phẩm trên 1 hàng */
+  gap: 30px;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  border: 1px solid #eaeaea; /* Viền mỏng như ảnh mẫu */
+  margin-bottom: 15px;
+  padding: 10px;
+}
+
+.product-meta {
+  font-size: 12px;
+  color: #777;
+  margin-bottom: 5px;
+}
+
+.product-name {
+  font-size: 14px;
+  font-weight: 400;
+  margin-bottom: 10px;
+  line-height: 1.4;
+  color: #333;
+  display: -webkit-box;
+  -webkit-line-clamp: 2; /* Rút gọn tên nếu quá dài */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.product-price {
+  font-size: 16px;
+  font-weight: 700;
+  color: #000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sold-count {
+  font-size: 12px;
+  font-weight: 400;
+  color: #666;
+}
+
+/* --- NEWSLETTER SECTION --- */
+.newsletter-section {
+  background-color: #3d4fb1; /* Màu xanh nền */
+  padding-top: 30px;
+}
+
+.newsletter-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.newsletter-text h3 {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.newsletter-text p {
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.newsletter-form {
+  display: flex;
+}
+
+.newsletter-form input {
+  padding: 10px;
+  width: 250px;
+  border: none;
+  outline: none;
+}
+
+.newsletter-form button {
+  padding: 10px 20px;
+  background-color: #ad88e5; /* Màu nút tím nhạt */
+  color: #fff;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.newsletter-banner {
+  width: 100%;
+  display: block;
+}
+
+/* --- FOOTER --- */
+.footer {
+  background-color: #fff;
+  padding-top: 50px;
+}
+
+.footer-main {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 2fr; /* Cột thông tin công ty rộng gấp đôi */
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.footer-col h3 {
+  font-family: "Monda", sans-serif;
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: #000;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col ul li {
+  margin-bottom: 12px;
+  font-family: "Playfair Display", serif;
+  font-size: 15px;
+}
+
+.company-info .footer-logo {
+  width: 100px;
+  margin-bottom: 15px;
+}
+
+.company-info p {
+  font-family: "Playfair Display", serif;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.footer-bottom {
+  background-color: #d9d9d9;
+  padding: 20px 0;
+  font-size: 12px;
+}
+
+.footer-bottom-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.copyright-links {
+  font-family: "Playfair Display", serif;
+  line-height: 1.8;
+}
+
+.license {
+  max-width: 400px;
+  text-align: right;
+  color: #555;
+}
